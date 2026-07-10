@@ -1,0 +1,14 @@
+{
+  "name": "etm-agentic-prototyping-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "slidev slides.md",
+    "build": "slidev build slides.md"
+  },
+  "dependencies": {
+    "@slidev/cli": "^52.2.0",
+    "@slidev/theme-default": "^0.25.0"
+  }
+}
