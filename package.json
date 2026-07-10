@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "slidev slides.md",
-    "build": "slidev build slides.md"
+    "build": "slidev build slides.md --base ./ && node scripts/copy-pages-404.mjs"
   },
   "dependencies": {
     "@slidev/cli": "^52.2.0",

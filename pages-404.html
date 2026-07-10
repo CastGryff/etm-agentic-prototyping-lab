@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Opening slide...</title>
+    <style>
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+        background: #246966;
+        color: #f7faf9;
+        font: 600 18px/1.5 system-ui, sans-serif;
+      }
+
+      body {
+        display: grid;
+        place-items: center;
+      }
+    </style>
+  </head>
+  <body>
+    <p>Opening the requested slide...</p>
+    <script>
+      const segments = location.pathname.split('/').filter(Boolean)
+      const project = segments.shift()
+      const requestedRoute = segments.join('/').replace(/\/+$/, '')
+      const validRoute = /^(?:\d+|presenter\/\d+|overview|entry)$/.test(requestedRoute)
+        ? requestedRoute
+        : '1'
+      const base = project ? `/${project}/` : '/'
+
+      location.replace(`${base}#/${validRoute}${location.search}`)
+    </script>
+  </body>
+</html>

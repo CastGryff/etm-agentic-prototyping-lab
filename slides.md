@@ -9,6 +9,7 @@ mdc: true
 class: lab-deck
 wakeLock: false
 preloadImages: false
+routerMode: hash
 colorSchema: light
 fonts:
   sans: Inter

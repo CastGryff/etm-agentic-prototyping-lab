@@ -33,7 +33,7 @@ jobs:
           PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: "1"
 
       - name: Build Slidev deck
-        run: npm run build -- --base "/${{ github.event.repository.name }}/" --router-mode hash
+        run: npm run build
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v6
