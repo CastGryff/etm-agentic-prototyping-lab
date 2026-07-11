@@ -994,11 +994,11 @@ Pause the formal presentation here. Work through the room one student at a time 
 
 ---
 
-<section class="hero-slide day2-hero">
+<section class="hero-slide">
   <div class="hero-copy">
     <p class="kicker">Day 2 Build Lab</p>
-    <h1>Build the Same Landing Page Three Ways</h1>
-    <p>Start with a coding agent, add a general workflow skill, then add Open Design and compare what changes.</p>
+    <h1>Agentic Prototyping</h1>
+    <p>Pick an object. Design a landing page. Build it with a coding agent. Show the result.</p>
   </div>
   <div class="hero-art">
     <div class="browser-frame">
@@ -1008,43 +1008,36 @@ Pause the formal presentation here. Work through the room one student at a time 
         <div class="product-lines">
           <b></b><b></b><b></b>
         </div>
-        <button>Compare</button>
+        <button>Launch</button>
       </div>
     </div>
-    <div class="flow-chip one">Agent</div>
-    <div class="flow-chip two">Skill</div>
-    <div class="flow-chip three">Design</div>
+    <div class="flow-chip one">Object</div>
+    <div class="flow-chip two">Design</div>
+    <div class="flow-chip three">Code</div>
   </div>
 </section>
 
 <!--
-Day 2 is a comparison workshop. The object and brief stay stable while the workflow changes.
+Day 2 is the hands-on build day.
 -->
 
 ---
 
 # Today's Goal
 
-<ul class="teaching-list outcome-list">
-  <li><strong>Build Version 1:</strong> ask Claude Code or Codex to create the landing page directly.</li>
-  <li><strong>Build Version 2:</strong> start from the same brief with Superpowers enabled and observe how the process changes.</li>
-  <li><strong>Build Version 3:</strong> use Open Design to create a visual direction, then produce the final working page.</li>
-  <li><strong>Compare the evidence:</strong> show all three versions and explain what each additional layer contributed.</li>
-</ul>
-
----
-
-# What We Are Comparing
-
-<div class="day2-preview">
-  <div><span>01</span><b>One product brief</b></div>
-  <div><span>02</span><b>Agent only</b></div>
-  <div><span>03</span><b>Agent + Superpowers</b></div>
-  <div><span>04</span><b>Agent + Open Design</b></div>
-  <div><span>05</span><b>Three-version demo</b></div>
+<div class="statement-grid">
+  <div class="statement-card hot">
+    <p class="kicker">Start with</p>
+    <h2>An ordinary object</h2>
+  </div>
+  <div class="statement-arrow">-></div>
+  <div class="statement-card cool">
+    <p class="kicker">End with</p>
+    <h2>A working product landing page</h2>
+  </div>
 </div>
 
-<p class="under-note">This is not a competition between models. Each team keeps its agent and brief stable so the workflow difference is visible.</p>
+<p class="under-note">Four teams of two will define the product, create a visual direction, build the page, check it in a browser, and present what they learned.</p>
 
 ---
 
@@ -1071,12 +1064,12 @@ Day 2 is a comparison workshop. The object and brief stay stable while the workf
   <div>
     <p class="kicker">8 people</p>
     <h2>4 teams of 2</h2>
-    <p>Each team uses one laptop and keeps all three versions available for comparison.</p>
+    <p>Small enough that both people stay active and can trade the keyboard naturally.</p>
   </div>
   <div>
     <p class="kicker">Working style</p>
     <h2>One screen, two voices</h2>
-    <p>Discuss the next move together, then trade the keyboard between rounds.</p>
+    <p>Talk first, drive one tool at a time, and review every output together.</p>
   </div>
 </div>
 
@@ -1085,27 +1078,13 @@ Day 2 is a comparison workshop. The object and brief stay stable while the workf
 # How Teams Work
 
 <ol class="teaching-list compact">
-  <li><strong>Decide together:</strong> agree on the product brief before opening any build tool.</li>
-  <li><strong>One person drives:</strong> one teammate types while both watch the prompt, files, and preview.</li>
-  <li><strong>Stop after each output:</strong> identify what happened before sending another instruction.</li>
-  <li><strong>Switch each round:</strong> change the person controlling the computer for Versions 2 and 3.</li>
-  <li><strong>Keep all three versions:</strong> do not overwrite an earlier page when starting the next round.</li>
-  <li><strong>Prepare together:</strong> both teammates should be able to explain the comparison in the final demo.</li>
+  <li><strong>Decide together:</strong> agree on object, audience, pain, promise, and CTA before opening a tool.</li>
+  <li><strong>Say the intent:</strong> explain what the next output should accomplish and why.</li>
+  <li><strong>One person drives:</strong> one person types or clicks while the other watches the story and result.</li>
+  <li><strong>Stop after each output:</strong> choose accept, revise, simplify, or hand off before sending another prompt.</li>
+  <li><strong>Rotate at checkpoints:</strong> switch after the brief, selected design, first working page, and QA.</li>
+  <li><strong>Prepare the demo evidence:</strong> keep the brief, key prompt, artifact reference, working preview, and one correction ready on the team laptop.</li>
 </ol>
-
----
-
-# Comparison Rules
-
-<ul class="teaching-list">
-  <li><strong>Same product brief:</strong> object, audience, pain, promise, tone, proof, CTA, and required sections stay the same.</li>
-  <li><strong>Same agent and model:</strong> a team may use Claude Code or Codex, but should not switch between rounds.</li>
-  <li><strong>Clean folder each time:</strong> every version begins separately so old code does not influence the next result.</li>
-  <li><strong>No design reference before Round 3:</strong> Open Design is intentionally introduced only in the final round.</li>
-  <li><strong>Keep evidence:</strong> save the prompt, screenshot, preview, time used, and one correction for each version.</li>
-</ul>
-
-<p class="under-note">This is a classroom comparison, not a scientific benchmark. The goal is to notice what each workflow changes.</p>
 
 ---
 
@@ -1126,18 +1105,18 @@ Day 2 is a comparison workshop. The object and brief stay stable while the workf
   <span>folding stool</span>
 </div>
 
-<p class="under-note">Draw quickly. The lesson is creating an angle and comparing workflows, not finding a perfect product.</p>
+<p class="under-note">Draw quickly. A strange combination of object and audience is useful because the lesson is creating the angle, not finding a perfect product.</p>
 
 ---
 
 # Object Selection Rules
 
 <ul class="teaching-list">
-  <li><strong>Choose quickly:</strong> the object is raw material, not the entire idea.</li>
-  <li><strong>Keep it physical:</strong> ordinary objects are easier to visualize and explain in page sections.</li>
-  <li><strong>Narrow the audience:</strong> "umbrella" is broad; "umbrella for bike commuters" creates decisions.</li>
-  <li><strong>Add one twist:</strong> use a situation, material, constraint, or personality to make it specific.</li>
-  <li><strong>Prototype the story:</strong> this is a landing-page experiment, not a manufacturing or market-research assignment.</li>
+  <li><strong>Choose quickly:</strong> the object is raw material, not the project itself.</li>
+  <li><strong>Keep it physical:</strong> ordinary objects are easier to visualize and turn into page sections.</li>
+  <li><strong>Narrow broad categories:</strong> "phone" is too broad; "alarm clock for deep sleepers" gives the team somewhere to start.</li>
+  <li><strong>Add one twist:</strong> choose a specific audience, situation, material, constraint, or personality.</li>
+  <li><strong>Prototype the story:</strong> this is not a manufacturing plan and the claims do not need to survive a board meeting.</li>
 </ul>
 
 ---
@@ -1186,7 +1165,35 @@ Must show on page:
 
 </div>
 
-<p class="under-note">Complete this once. Every round uses the same answers.</p>
+<p class="under-note">Do not open Open Design until both teammates can explain these lines in plain language.</p>
+
+---
+
+# What We Are Comparing
+
+<div class="day2-preview">
+  <div><span>01</span><b>One product brief</b></div>
+  <div><span>02</span><b>Agent only</b></div>
+  <div><span>03</span><b>Agent + Superpowers</b></div>
+  <div><span>04</span><b>Agent + Open Design</b></div>
+  <div><span>05</span><b>Three-version demo</b></div>
+</div>
+
+<p class="under-note">This is not a competition between models. Each team keeps its agent and brief stable so the workflow difference is visible.</p>
+
+---
+
+# Comparison Rules
+
+<ul class="teaching-list">
+  <li><strong>Same product brief:</strong> object, audience, pain, promise, tone, proof, CTA, and required sections stay the same.</li>
+  <li><strong>Same agent and model:</strong> a team may use Claude Code or Codex, but should not switch between rounds.</li>
+  <li><strong>Clean folder each time:</strong> every version begins separately so old code does not influence the next result.</li>
+  <li><strong>No design reference before Round 3:</strong> Open Design is intentionally introduced only in the final round.</li>
+  <li><strong>Keep evidence:</strong> save the prompt, screenshot, preview, time used, and one correction for each version.</li>
+</ul>
+
+<p class="under-note">This is a classroom comparison, not a scientific benchmark. The goal is to notice what each workflow changes.</p>
 
 ---
 

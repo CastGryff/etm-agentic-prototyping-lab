@@ -239,39 +239,6 @@
 .flow-chip.two { top: 252px; right: -12px; background: var(--cyan); color: var(--ink); }
 .flow-chip.three { bottom: 32px; left: 0; background: var(--lime); color: var(--ink); }
 
-.day2-hero {
-  grid-template-columns: 0.98fr 1.02fr;
-  gap: 40px;
-}
-
-.day2-hero .hero-copy h1 {
-  max-width: 560px;
-  font-size: 54px;
-  line-height: 1;
-}
-
-.day2-hero .hero-copy p:last-child {
-  max-width: 560px;
-  font-size: 22px;
-}
-
-.day2-hero .hero-art {
-  min-height: 440px;
-}
-
-.day2-hero .browser-frame {
-  inset: 34px 0 58px 24px;
-}
-
-.day2-hero .flow-chip.two {
-  top: 232px;
-  right: -8px;
-}
-
-.day2-hero .flow-chip.three {
-  bottom: 78px;
-}
-
 .statement-grid {
   display: grid;
   grid-template-columns: 1fr 90px 1fr;
@@ -641,10 +608,17 @@
 
 .day2-preview {
   grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
 }
 
 .day2-preview div {
   min-height: 300px;
+  padding: 18px;
+}
+
+.day2-preview b {
+  font-size: 22px;
+  line-height: 1.06;
 }
 
 .folder-map,
