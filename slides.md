@@ -103,8 +103,8 @@ Use this to calibrate the room before teaching. It should be a conversation, not
   <li><strong>Day 1 foundations:</strong> what LLMs are, how agents use tools, and why checking matters.</li>
   <li><strong>Tool concepts:</strong> coding agents, MCP, skills, Open Design, and how these pieces connect.</li>
   <li><strong>Setup:</strong> install or access Claude Code, Codex, and Open Design; understand login and API-key paths.</li>
-  <li><strong>Day 2 workflow:</strong> pick an object, define an angle, generate a design direction, build a prototype, and QA it.</li>
-  <li><strong>Showcase:</strong> present what was built, what changed, and what the team learned.</li>
+  <li><strong>Day 2 comparison:</strong> build the same landing page with a coding agent alone, with Superpowers, and with Open Design.</li>
+  <li><strong>Showcase:</strong> present all three versions, what changed, and what still required human judgment.</li>
 </ol>
 
 ---
@@ -114,8 +114,9 @@ Use this to calibrate the room before teaching. It should be a conversation, not
 <ul class="teaching-list">
   <li><strong>LLMs:</strong> the base models that read context and generate answers, plans, copy, and code.</li>
   <li><strong>Claude Code or Codex:</strong> coding agents that work inside a project folder and can edit real files.</li>
-  <li><strong>Open Design:</strong> design agent/workspace for creating visual directions and web artifacts.</li>
-  <li><strong>MCP and skills:</strong> ways tools and repeatable workflows get connected to agents.</li>
+  <li><strong>Superpowers:</strong> a general development workflow built from reusable skills.</li>
+  <li><strong>Open Design:</strong> design-specific skills, systems, visual directions, and web artifacts.</li>
+  <li><strong>MCP and skills:</strong> ways capabilities and repeatable processes get connected to agents.</li>
   <li><strong>Browser preview:</strong> the final judge for whether the page actually works and fits.</li>
 </ul>
 
@@ -140,7 +141,7 @@ Use this to calibrate the room before teaching. It should be a conversation, not
   <div class="mock-cta">Final call to action</div>
 </div>
 
-<p class="under-note">Start with an ordinary object. End with a browser-viewable landing page your team can explain.</p>
+<p class="under-note">Start with one ordinary object. End with three comparable versions and one final browser-viewable landing page.</p>
 
 ---
 
@@ -619,7 +620,7 @@ This should make skills feel concrete. They are a way to preserve a good process
   </div>
 </div>
 
-<p class="under-note">MCP gives the agent access. Skills tell the agent how to use that access well.</p>
+<p class="under-note">On Day 2, Superpowers will be our example of a general workflow skill before we add design-specific support.</p>
 
 <!--
 This is the bridge into Open Design. Open Design benefits from skills because design work needs a repeatable process, not just free-form generation.
@@ -650,7 +651,7 @@ This slide explains why skills are especially useful for Open Design. It prepare
     <li>Claude Code, Codex, or another agent remains the general engine that reads and writes the files.</li>
     <li>Open Design adds design skills, templates, design systems, visual references, live preview, and critique tools.</li>
     <li>The output is not only a picture: it creates real local artifacts such as HTML pages, prototypes, decks, images, and video.</li>
-    <li><strong>For Day 2:</strong> it gives each team a stronger visual starting point and a place to refine it before and during implementation.</li>
+  <li><strong>For Day 2:</strong> it is the third round, adding design-specific context after the agent-only and Superpowers versions.</li>
   </ul>
   <figure class="online-shot">
     <img src="./assets/open-design-home.png" alt="Open Design home screen">
@@ -713,7 +714,7 @@ Keep the example small. This is not yet the full Day 2 build; it shows the kind 
   <li><strong>The team still decides:</strong> people choose the direction, inspect the rendered page, correct it, and explain the result.</li>
 </ol>
 
-<p class="under-note">Remember the relationship, not every term: model + tools + process + design guidance -> a page the team can inspect.</p>
+<p class="under-note">Day 2 makes this visible: agent only -> add a general process -> add design-specific guidance -> compare the pages.</p>
 
 <!--
 This distinction prevents confusion. Open Design and coding agents are related, but not the same tool.
@@ -925,14 +926,14 @@ This is the recovery procedure students should use during Day 2. Demonstrate it 
 # Day 2 Preview
 
 <div class="day2-preview">
-  <div><span>01</span><b>Pick a random object</b></div>
-  <div><span>02</span><b>Find a product angle</b></div>
-  <div><span>03</span><b>Design with Open Design</b></div>
-  <div><span>04</span><b>Build with a coding agent</b></div>
-  <div><span>05</span><b>Show the landing page</b></div>
+  <div><span>01</span><b>Write one product brief</b></div>
+  <div><span>02</span><b>Build with the agent only</b></div>
+  <div><span>03</span><b>Add Superpowers</b></div>
+  <div><span>04</span><b>Add Open Design</b></div>
+  <div><span>05</span><b>Show three versions</b></div>
 </div>
 
-<p class="under-note">Groups will work around one screen: one person drives, everyone reviews prompts and output.</p>
+<p class="under-note">The object and brief stay the same. Each round changes one layer of support so the difference is easier to see.</p>
 
 <!--
 This connects fundamentals and setup to the workshop. It should be simple and easy to remember.
@@ -993,11 +994,11 @@ Pause the formal presentation here. Work through the room one student at a time 
 
 ---
 
-<section class="hero-slide">
+<section class="hero-slide day2-hero">
   <div class="hero-copy">
     <p class="kicker">Day 2 Build Lab</p>
-    <h1>Agentic Prototyping</h1>
-    <p>Pick an object. Design a landing page. Build it with a coding agent. Show the result.</p>
+    <h1>Build the Same Landing Page Three Ways</h1>
+    <p>Start with a coding agent, add a general workflow skill, then add Open Design and compare what changes.</p>
   </div>
   <div class="hero-art">
     <div class="browser-frame">
@@ -1007,56 +1008,60 @@ Pause the formal presentation here. Work through the room one student at a time 
         <div class="product-lines">
           <b></b><b></b><b></b>
         </div>
-        <button>Launch</button>
+        <button>Compare</button>
       </div>
     </div>
-    <div class="flow-chip one">Object</div>
-    <div class="flow-chip two">Design</div>
-    <div class="flow-chip three">Code</div>
+    <div class="flow-chip one">Agent</div>
+    <div class="flow-chip two">Skill</div>
+    <div class="flow-chip three">Design</div>
   </div>
 </section>
 
 <!--
-Day 2 is the hands-on build day.
+Day 2 is a comparison workshop. The object and brief stay stable while the workflow changes.
 -->
 
 ---
 
 # Today's Goal
 
-<div class="statement-grid">
-  <div class="statement-card hot">
-    <p class="kicker">Start with</p>
-    <h2>An ordinary object</h2>
-  </div>
-  <div class="statement-arrow">-></div>
-  <div class="statement-card cool">
-    <p class="kicker">End with</p>
-    <h2>A working product landing page</h2>
-  </div>
+<ul class="teaching-list outcome-list">
+  <li><strong>Build Version 1:</strong> ask Claude Code or Codex to create the landing page directly.</li>
+  <li><strong>Build Version 2:</strong> start from the same brief with Superpowers enabled and observe how the process changes.</li>
+  <li><strong>Build Version 3:</strong> use Open Design to create a visual direction, then produce the final working page.</li>
+  <li><strong>Compare the evidence:</strong> show all three versions and explain what each additional layer contributed.</li>
+</ul>
+
+---
+
+# What We Are Comparing
+
+<div class="day2-preview">
+  <div><span>01</span><b>One product brief</b></div>
+  <div><span>02</span><b>Agent only</b></div>
+  <div><span>03</span><b>Agent + Superpowers</b></div>
+  <div><span>04</span><b>Agent + Open Design</b></div>
+  <div><span>05</span><b>Three-version demo</b></div>
 </div>
 
-<p class="under-note">Four teams of two will define the product, create a visual direction, build the page, check it in a browser, and present what they learned.</p>
+<p class="under-note">This is not a competition between models. Each team keeps its agent and brief stable so the workflow difference is visible.</p>
 
 ---
 
 # Day 2 Schedule
 
 <ol class="teaching-list compact">
-  <li><strong>9:00-9:25:</strong> briefing, workflow, team habits, and today's finish line.</li>
-  <li><strong>9:25-9:45:</strong> form four teams, draw objects, and complete the product brief.</li>
-  <li><strong>9:45-10:30:</strong> Open Design walkthrough, then create and review the design direction.</li>
-  <li><strong>10:30-11:45:</strong> coding-agent walkthrough and Build Round 1; get a simple page opening locally.</li>
-  <li><strong>Around 11:45:</strong> lunch for 30-45 minutes; the exact return time will be announced.</li>
-  <li><strong>Return-1:25:</strong> Build Round 2; finish the page, browser QA, and prepare the demo.</li>
-  <li><strong>1:25-1:50:</strong> four team demos, five minutes each, with transition time.</li>
-  <li><strong>1:50-2:00:</strong> reflection, resources, and close.</li>
-  <li><strong>2:00-3:00 optional:</strong> open studio, troubleshooting, extra iteration, or longer demos.</li>
+  <li><strong>9:00-9:20:</strong> form teams, draw an object, define the angle, and complete one product brief.</li>
+  <li><strong>9:20-9:45:</strong> Round 1 - build directly with Claude Code or Codex.</li>
+  <li><strong>9:45-10:00:</strong> one-minute baseline shares and quick discussion.</li>
+  <li><strong>10:00-10:15:</strong> install or enable Superpowers and start a clean second folder.</li>
+  <li><strong>10:15-11:00:</strong> Round 2 - use the same brief with Superpowers.</li>
+  <li><strong>11:00-11:20:</strong> compare Versions 1 and 2, then share what changed.</li>
+  <li><strong>11:20-12:00:</strong> lunch for about 40 minutes; the exact return time will be announced.</li>
+  <li><strong>12:00-1:25:</strong> Open Design walkthrough and Round 3 final build.</li>
+  <li><strong>1:25-1:45:</strong> browser QA and final comparison preparation.</li>
+  <li><strong>1:45-2:20:</strong> four team demos and closing discussion. Open studio can continue until 3:00.</li>
 </ol>
-
-<!--
-The core agenda finishes by 2:00 PM. The final hour is useful when available, but no team should need it to complete the required prototype and demo.
--->
 
 ---
 
@@ -1066,12 +1071,12 @@ The core agenda finishes by 2:00 PM. The final hour is useful when available, bu
   <div>
     <p class="kicker">8 people</p>
     <h2>4 teams of 2</h2>
-    <p>Small enough that both people stay active and can trade the keyboard naturally.</p>
+    <p>Each team uses one laptop and keeps all three versions available for comparison.</p>
   </div>
   <div>
     <p class="kicker">Working style</p>
     <h2>One screen, two voices</h2>
-    <p>Talk first, drive one tool at a time, and review every output together.</p>
+    <p>Discuss the next move together, then trade the keyboard between rounds.</p>
   </div>
 </div>
 
@@ -1080,13 +1085,27 @@ The core agenda finishes by 2:00 PM. The final hour is useful when available, bu
 # How Teams Work
 
 <ol class="teaching-list compact">
-  <li><strong>Decide together:</strong> agree on object, audience, pain, promise, and CTA before opening a tool.</li>
-  <li><strong>Say the intent:</strong> explain what the next output should accomplish and why.</li>
-  <li><strong>One person drives:</strong> one person types or clicks while the other watches the story and result.</li>
-  <li><strong>Stop after each output:</strong> choose accept, revise, simplify, or hand off before sending another prompt.</li>
-  <li><strong>Rotate at checkpoints:</strong> switch after the brief, selected design, first working page, and QA.</li>
-  <li><strong>Prepare the demo evidence:</strong> keep the brief, key prompt, artifact reference, working preview, and one correction ready on the team laptop.</li>
+  <li><strong>Decide together:</strong> agree on the product brief before opening any build tool.</li>
+  <li><strong>One person drives:</strong> one teammate types while both watch the prompt, files, and preview.</li>
+  <li><strong>Stop after each output:</strong> identify what happened before sending another instruction.</li>
+  <li><strong>Switch each round:</strong> change the person controlling the computer for Versions 2 and 3.</li>
+  <li><strong>Keep all three versions:</strong> do not overwrite an earlier page when starting the next round.</li>
+  <li><strong>Prepare together:</strong> both teammates should be able to explain the comparison in the final demo.</li>
 </ol>
+
+---
+
+# Comparison Rules
+
+<ul class="teaching-list">
+  <li><strong>Same product brief:</strong> object, audience, pain, promise, tone, proof, CTA, and required sections stay the same.</li>
+  <li><strong>Same agent and model:</strong> a team may use Claude Code or Codex, but should not switch between rounds.</li>
+  <li><strong>Clean folder each time:</strong> every version begins separately so old code does not influence the next result.</li>
+  <li><strong>No design reference before Round 3:</strong> Open Design is intentionally introduced only in the final round.</li>
+  <li><strong>Keep evidence:</strong> save the prompt, screenshot, preview, time used, and one correction for each version.</li>
+</ul>
+
+<p class="under-note">This is a classroom comparison, not a scientific benchmark. The goal is to notice what each workflow changes.</p>
 
 ---
 
@@ -1107,18 +1126,18 @@ The core agenda finishes by 2:00 PM. The final hour is useful when available, bu
   <span>folding stool</span>
 </div>
 
-<p class="under-note">Draw quickly. A strange combination of object and audience is useful because the lesson is creating the angle, not finding a perfect product.</p>
+<p class="under-note">Draw quickly. The lesson is creating an angle and comparing workflows, not finding a perfect product.</p>
 
 ---
 
 # Object Selection Rules
 
 <ul class="teaching-list">
-  <li><strong>Choose quickly:</strong> the object is raw material, not the project itself.</li>
-  <li><strong>Keep it physical:</strong> ordinary objects are easier to visualize and turn into page sections.</li>
-  <li><strong>Narrow broad categories:</strong> "phone" is too broad; "alarm clock for deep sleepers" gives the team somewhere to start.</li>
-  <li><strong>Add one twist:</strong> choose a specific audience, situation, material, constraint, or personality.</li>
-  <li><strong>Prototype the story:</strong> this is not a manufacturing plan and the claims do not need to survive a board meeting.</li>
+  <li><strong>Choose quickly:</strong> the object is raw material, not the entire idea.</li>
+  <li><strong>Keep it physical:</strong> ordinary objects are easier to visualize and explain in page sections.</li>
+  <li><strong>Narrow the audience:</strong> "umbrella" is broad; "umbrella for bike commuters" creates decisions.</li>
+  <li><strong>Add one twist:</strong> use a situation, material, constraint, or personality to make it specific.</li>
+  <li><strong>Prototype the story:</strong> this is a landing-page experiment, not a manufacturing or market-research assignment.</li>
 </ul>
 
 ---
@@ -1167,106 +1186,275 @@ Must show on page:
 
 </div>
 
-<p class="under-note">Do not open Open Design until both teammates can explain these lines in plain language.</p>
+<p class="under-note">Complete this once. Every round uses the same answers.</p>
 
 ---
 
-# Why AI Frontends Look Generic
-
-<ul class="teaching-list">
-  <li><strong>Generic brief:</strong> "make a modern landing page" produces generic audience, copy, and layout.</li>
-  <li><strong>No visual reference:</strong> the agent falls back to familiar gradients, cards, dashboards, and stock patterns.</li>
-  <li><strong>No hierarchy:</strong> asking for everything at once makes every section compete for attention.</li>
-  <li><strong>No browser evidence:</strong> the agent may edit valid code without seeing clipping, weak scale, or a poor first screen.</li>
-  <li><strong>No finish line:</strong> endless "make it better" turns create decorative churn instead of a clearer product story.</li>
-</ul>
-
----
-
-# Inputs That Improve Frontend Work
-
-<ul class="teaching-list">
-  <li><strong>A specific product brief:</strong> audience, situation, pain, promise, proof, CTA.</li>
-  <li><strong>A visible reference:</strong> Open Design artifact, screenshot, real product page, or named visual direction.</li>
-  <li><strong>A skill or design system:</strong> a saved process and rules for typography, color, spacing, imagery, and tone.</li>
-  <li><strong>Build constraints:</strong> static HTML/CSS, responsive behavior, required sections, and one creative moment.</li>
-  <li><strong>Acceptance checks:</strong> first screen, phone layout, readable copy, working CTA, no clipping or overlap.</li>
-</ul>
-
----
-
-# Landing Page Blueprint
+# Landing Page Requirements
 
 <ol class="teaching-list compact">
   <li><strong>Hero:</strong> product name, one-sentence promise, visible product cue, and primary CTA.</li>
   <li><strong>Benefits:</strong> three audience-specific reasons the object matters.</li>
-  <li><strong>Details:</strong> features, materials, or workflow that make the promise believable.</li>
-  <li><strong>Proof:</strong> quote, metric, comparison, use case, test, or visual before/after.</li>
-  <li><strong>One creative section:</strong> the team invents one section that could only belong to this product.</li>
-  <li><strong>Final CTA:</strong> repeat one action after the visitor understands the value.</li>
+  <li><strong>Details or proof:</strong> features, materials, workflow, quote, metric, use case, or comparison.</li>
+  <li><strong>One creative section:</strong> an interaction or visual idea that could only belong to this product.</li>
+  <li><strong>Final CTA:</strong> repeat one clear action after the visitor understands the value.</li>
+  <li><strong>Responsive behavior:</strong> readable laptop and phone layouts with no clipping or overlap.</li>
 </ol>
 
 ---
 
-# The Creative Section
+# Keep the Three Versions Separate
+
+<div class="prompt-card code-prompt">
+
+```text
+team-product/
+  01-baseline/
+  02-superpowers/
+  03-open-design/
+  brief.txt
+```
+
+</div>
 
 <ul class="teaching-list compact">
-  <li><strong>Choose your situation:</strong> let the visitor select a use case and reveal a matching benefit.</li>
-  <li><strong>Object anatomy:</strong> show an exploded view or labeled diagram of the ordinary object.</li>
-  <li><strong>Before / after:</strong> compare the annoying moment with the improved version.</li>
-  <li><strong>A ridiculous test:</strong> demonstrate strength, silence, speed, portability, or mess resistance.</li>
-  <li><strong>Personality moment:</strong> add one playful interaction, line of copy, animation, or visual surprise.</li>
-  <li><strong>Constraint:</strong> it still has to support the product story and work on a phone.</li>
+  <li><strong>Copy the same <code>brief.txt</code> into each round.</strong></li>
+  <li>Open the coding agent inside only the folder for the current round.</li>
+  <li>Do not copy generated HTML or CSS from an earlier version.</li>
+  <li>Keep each preview available so the final comparison is immediate.</li>
 </ul>
 
 ---
 
-# Example: Cable Organizer
+# Before Round 1
 
-<div class="example-split">
-  <div class="object-card">Cable organizer</div>
-  <div>
-    <h2>For engineering students with messy lab benches.</h2>
-    <p>Keeps cables visible, labeled, and ready for debugging.</p>
-    <button>Organize your bench</button>
-  </div>
+<div class="workshop-readiness">
+  <section>
+    <h2>Each team needs</h2>
+    <ul class="teaching-list compact">
+      <li>One completed product brief.</li>
+      <li>Three clearly named version folders.</li>
+      <li>One working Claude Code or Codex path.</li>
+      <li>A local browser preview method.</li>
+    </ul>
+  </section>
+  <section>
+    <h2>If a tool fails</h2>
+    <ul class="teaching-list compact">
+      <li>After five minutes blocked, ask for help.</li>
+      <li>Use the instructor agent path if access fails.</li>
+      <li>Keep the build to static HTML/CSS.</li>
+      <li>Nothing needs to be submitted or deployed.</li>
+    </ul>
+  </section>
 </div>
-
-<p class="under-note">Creative section: drag a cable into the correct labeled channel and watch the bench become readable.</p>
-
----
-
-# The Working Loop
-
-<p class="bridge-line">The first output is material for the next decision, not the finish line.</p>
-
-<ol class="teaching-list compact">
-  <li><strong>Intent:</strong> say what the team wants and why it matters for the audience.</li>
-  <li><strong>Output:</strong> let the tool create a design, page, or suggested change.</li>
-  <li><strong>Review:</strong> compare the result against the brief and the rendered browser view.</li>
-  <li><strong>Improve:</strong> give one specific correction based on what the team observed.</li>
-  <li><strong>Checkpoint:</strong> decide whether to continue, simplify, hand off, or prepare the demo.</li>
-</ol>
 
 ---
 layout: section
 ---
 
-<div class="section-mark">Day 2 / Design</div>
-<h1>Make the Direction Visible</h1>
-<p>Use these slides when teams begin Open Design. They are working references, not part of the opening lecture.</p>
+<div class="section-mark">Day 2 / Round 1</div>
+<h1>Build with the Coding Agent Only</h1>
+<p>Use a reasonable brief and a direct prompt. Superpowers and Open Design are not used yet.</p>
+
+---
+
+# Round 1: Direct Prompt
+
+<div class="prompt-card code-prompt">
+
+```text
+Build a responsive static landing page for this product.
+
+[Paste the completed product brief.]
+
+Use index.html and style.css.
+Include a hero, three benefits, details or proof,
+one product-specific creative section, and a final CTA.
+Open or preview the page and tell us what you checked.
+```
+
+</div>
+
+<p class="under-note">This is a fair baseline, not an intentionally bad prompt. Every later round starts from this same request.</p>
+
+---
+
+# Round 1: Step by Step
+
+<ol class="teaching-list compact">
+  <li><strong>Open <code>01-baseline</code>:</strong> confirm the agent is working inside the correct empty folder.</li>
+  <li><strong>Start the same agent and model</strong> the team will use for all three rounds.</li>
+  <li><strong>Paste the direct prompt:</strong> include the completed brief without adding a design reference.</li>
+  <li><strong>Let it build:</strong> answer only essential questions and allow one specific correction.</li>
+  <li><strong>Stop at 25 minutes:</strong> open the page even if the agent says it is unfinished.</li>
+  <li><strong>Save evidence:</strong> screenshot the first screen and note what the agent actually checked.</li>
+</ol>
+
+---
+
+# Check the Baseline in the Browser
+
+<ul class="teaching-list checklist">
+  <li><strong>Can you identify the object, audience, and promise in five seconds?</strong></li>
+  <li><strong>Are the required sections present?</strong></li>
+  <li><strong>Does the first screen show the product, promise, and CTA?</strong></li>
+  <li><strong>Does it work at phone width?</strong></li>
+  <li><strong>What feels generic, missing, clipped, or confusing?</strong></li>
+  <li><strong>What did the agent verify, and what did it only claim?</strong></li>
+</ul>
+
+---
+
+# Round 1 Share
+
+<div class="handoff-stage">
+  <div>
+    <p class="kicker">60 seconds per team</p>
+    <h2>Show the baseline.</h2>
+  </div>
+  <ol class="teaching-list compact">
+    <li>State the object, audience, and promise.</li>
+    <li>Show the first screen and creative section.</li>
+    <li>Name one thing that worked.</li>
+    <li>Name one problem the direct build did not solve.</li>
+  </ol>
+</div>
+
+<p class="under-note">Do not fix everything yet. Version 1 must remain visible for the later comparison.</p>
+
+---
+layout: section
+---
+
+<div class="section-mark">Day 2 / Round 2</div>
+<h1>Add Superpowers</h1>
+<p>Use the same brief in a clean folder and observe what changes when the agent follows a general development workflow.</p>
+
+---
+
+# What Superpowers Changes
+
+<ul class="teaching-list">
+  <li><strong>It may pause before coding:</strong> the agent can ask questions and clarify what should be built.</li>
+  <li><strong>It adds a repeatable process:</strong> brainstorming, planning, implementation, review, and verification.</li>
+  <li><strong>It makes checks more explicit:</strong> the agent is encouraged to gather evidence before declaring success.</li>
+  <li><strong>It does not automatically add design taste:</strong> a stronger process may still produce an ordinary-looking page.</li>
+  <li><strong>Our question:</strong> does the workflow improve decisions, completeness, and verification compared with Version 1?</li>
+</ul>
+
+---
+
+# Install or Enable Superpowers
+
+<div class="command-table">
+  <div><code>Claude Code</code><span>Run <strong>/plugin install superpowers@claude-plugins-official</strong>.</span></div>
+  <div><code>Codex App</code><span>Open <strong>Plugins</strong>, find <strong>Superpowers</strong> in Coding, and click <strong>+</strong>.</span></div>
+  <div><code>Codex CLI</code><span>Run <strong>/plugins</strong>, search for <strong>Superpowers</strong>, then choose <strong>Install Plugin</strong>.</span></div>
+  <div><code>After install</code><span>Start a new agent session inside <strong>02-superpowers</strong>. Restart the app or CLI if the plugin is not discovered.</span></div>
+</div>
+
+<p class="under-note">Install only from the official marketplace or <strong>obra/superpowers</strong>. The plugin is installed separately for each coding-agent tool.</p>
+
+---
+
+# Round 2: Same Brief, Clean Folder
+
+<ol class="teaching-list compact">
+  <li><strong>Open <code>02-superpowers</code>:</strong> do not copy Version 1 files into it.</li>
+  <li><strong>Start the same model:</strong> the only intended change is the added workflow skill.</li>
+  <li><strong>Paste the exact Round 1 prompt and brief.</strong></li>
+  <li><strong>Answer from the brief:</strong> if the agent asks questions, do not invent a new audience or product direction.</li>
+  <li><strong>Let the workflow happen:</strong> notice whether it brainstorms, plans, divides work, reviews, or verifies.</li>
+  <li><strong>Stop at 45 minutes:</strong> open the page and save the same evidence as Version 1.</li>
+</ol>
+
+---
+
+# What to Notice During Round 2
+
+<div class="contrast-panel compact-contrast">
+  <div>
+    <h2>Process evidence</h2>
+    <p>Questions asked, plan quality, smaller tasks, explanations, review steps, and browser verification.</p>
+  </div>
+  <div>
+    <h2>Page evidence</h2>
+    <p>Product clarity, required sections, responsive behavior, creative section, visual hierarchy, and remaining problems.</p>
+  </div>
+</div>
+
+<p class="under-note">A longer answer is not automatically better. Look for decisions and checks that changed the artifact.</p>
+
+---
+
+# Compare Versions 1 and 2
+
+<div class="command-table">
+  <div><code>Before coding</code><span>Did the agent ask useful questions or create a plan?</span></div>
+  <div><code>During coding</code><span>Did it work in smaller steps or explain more clearly?</span></div>
+  <div><code>Verification</code><span>Did it actually open and inspect the result?</span></div>
+  <div><code>Completeness</code><span>Which required sections or behaviors improved?</span></div>
+  <div><code>Visual quality</code><span>Did the page become more specific, or mainly more organized?</span></div>
+  <div><code>Tradeoff</code><span>What improved, and what became slower or more complicated?</span></div>
+</div>
+
+---
+
+# Round 2 Share
+
+<div class="handoff-stage">
+  <div>
+    <p class="kicker">90 seconds per team</p>
+    <h2>Show Versions 1 and 2.</h2>
+  </div>
+  <ol class="teaching-list compact">
+    <li>Show both first screens side by side.</li>
+    <li>Name one process difference.</li>
+    <li>Name one visible improvement or regression.</li>
+    <li>Say whether the skill changed design quality, development quality, or both.</li>
+  </ol>
+</div>
+
+---
+layout: section
+---
+
+<div class="section-mark">About 40 Minutes</div>
+<h1>Lunch Break</h1>
+<p>Return at ________. Keep Versions 1 and 2 unchanged and leave both preview instructions noted.</p>
+
+---
+layout: section
+---
+
+<div class="section-mark">Day 2 / Round 3</div>
+<h1>Add Open Design</h1>
+<p>Use the same brief again, add design-specific guidance and a visible artifact, then create the final version.</p>
+
+---
+
+# What Open Design Adds
+
+<ul class="teaching-list">
+  <li><strong>Design-specific guidance:</strong> skills, templates, design systems, references, and critique.</li>
+  <li><strong>A visible direction before final coding:</strong> hierarchy, typography, color, imagery, spacing, and product signal.</li>
+  <li><strong>A rendered artifact:</strong> the team can judge a real page instead of describing a style from memory.</li>
+  <li><strong>A stronger handoff:</strong> the final coding pass receives the brief plus concrete visual decisions.</li>
+  <li><strong>Our question:</strong> what changes when the agent receives domain-specific design context?</li>
+</ul>
 
 ---
 
 # Open Design: Step by Step
 
 <ol class="teaching-list compact">
-  <li><strong>Start from the brief:</strong> bring object, audience, situation, pain, promise, tone, proof, and CTA.</li>
-  <li><strong>Create one team project:</strong> keep this object's outputs and follow-ups together.</li>
-  <li><strong>Choose a useful skill or design system:</strong> use a landing-page workflow and a visual direction that fits the audience.</li>
-  <li><strong>Ask for a direction:</strong> request a buildable page concept, not an imaginary production platform.</li>
-  <li><strong>Open the rendered preview:</strong> judge the real artifact before asking for changes.</li>
-  <li><strong>Revise once or twice:</strong> stop when the direction is clear enough to build.</li>
+  <li><strong>Start from the unchanged brief:</strong> object, audience, pain, promise, tone, proof, CTA, and sections.</li>
+  <li><strong>Create one team project</strong> named after the object.</li>
+  <li><strong>Choose useful guidance:</strong> a landing-page skill plus a visual direction that fits the audience.</li>
+  <li><strong>Generate a buildable artifact:</strong> ask for responsive HTML/CSS rather than an imaginary full platform.</li>
+  <li><strong>Open the preview:</strong> judge the real first screen, page structure, and phone fit.</li>
+  <li><strong>Revise once or twice:</strong> stop when the visual direction is clear enough for the final build.</li>
 </ol>
 
 ---
@@ -1279,20 +1467,14 @@ layout: section
     <figcaption>Studio: conversation, project files, and rendered artifact</figcaption>
   </figure>
   <ol class="teaching-list compact">
-    <li><strong>Home:</strong> start one project and name it after the team's object.</li>
+    <li><strong>Home:</strong> start and name one project.</li>
     <li><strong>Skill:</strong> choose a prototype or landing-page workflow.</li>
-    <li><strong>Design system:</strong> choose one visual direction that fits the audience.</li>
-    <li><strong>Brief:</strong> paste the completed worksheet and generate the first artifact.</li>
-    <li><strong>Studio:</strong> open Preview and Files; judge the rendered artifact, not only the chat.</li>
-    <li><strong>Continue:</strong> revise in the same project, or save/open the source with the coding agent.</li>
+    <li><strong>Design system:</strong> choose one visual direction for the audience.</li>
+    <li><strong>Brief:</strong> paste the completed worksheet and generate.</li>
+    <li><strong>Studio:</strong> open Preview and Files; judge the artifact, not only the chat.</li>
+    <li><strong>Continue:</strong> revise the artifact or open its files with the coding agent.</li>
   </ol>
 </div>
-
-<p class="under-note">The interface may move slightly between versions. The stable workflow is: choose guidance -> send brief -> preview -> revise -> save or continue.</p>
-
-<!--
-Use this slide for orientation, then show the same path live in Open Design. Keep a screenshot available in case the live demo is unavailable.
--->
 
 ---
 
@@ -1301,16 +1483,13 @@ Use this slide for orientation, then show the same path live in Open Design. Kee
 <div class="prompt-card">
 
 ```text
-Create a landing-page direction for:
-Object: [ordinary object]
-Audience: [specific audience]
-Situation / pain: [annoying moment]
-Promise: [before / after change]
-Tone: [practical / playful / technical / calm / etc.]
-Proof: [why the claim feels believable]
-CTA: [single visitor action]
+Create a landing-page direction from this product brief:
 
-Include one creative section specific to this product.
+[Paste the same brief used in Rounds 1 and 2.]
+
+Include hero, benefits, details or proof,
+one product-specific creative section, and final CTA.
+Choose a visual direction that fits the audience and tone.
 Keep the result implementable as responsive HTML/CSS.
 ```
 
@@ -1318,53 +1497,29 @@ Keep the result implementable as responsive HTML/CSS.
 
 ---
 
-# After the First Open Design Output
-
-<ol class="teaching-list compact">
-  <li><strong>Name what is working:</strong> product signal, visual style, hierarchy, page structure, or useful copy.</li>
-  <li><strong>Name what is weak:</strong> generic audience, unclear promise, clutter, clipped text, weak CTA, or hard-to-build detail.</li>
-  <li><strong>Write one correction:</strong> describe the observed problem and the outcome you want.</li>
-  <li><strong>Repeat once or twice:</strong> stop when the page has a clear direction, not when it feels perfect.</li>
-  <li><strong>Choose the handoff path:</strong> continue from its files or pass the artifact to a separate coding project.</li>
-</ol>
-
----
-
-# Open Design Review Checklist
+# Review the Open Design Output
 
 <ul class="teaching-list">
   <li><strong>Five-second message:</strong> can someone identify the object, audience, and promise immediately?</li>
-  <li><strong>Page structure:</strong> are hero, benefits, details/proof, creative section, and final CTA present?</li>
   <li><strong>Visual fit:</strong> do type, color, imagery, spacing, and tone support this audience?</li>
-  <li><strong>Buildability:</strong> can the direction be reproduced or continued with straightforward HTML/CSS?</li>
-  <li><strong>Risk:</strong> what is generic, clipped, overdecorated, unreadable, or likely to fail on a phone?</li>
+  <li><strong>Page structure:</strong> are the required sections present and clearly ordered?</li>
+  <li><strong>Specificity:</strong> what could only belong to this product instead of any startup?</li>
+  <li><strong>Buildability:</strong> can the team continue or reproduce the direction with straightforward HTML/CSS?</li>
+  <li><strong>One correction:</strong> name the observed problem and the result you want before regenerating.</li>
 </ul>
 
 ---
 
-# Open Design Follow-Ups
-
-<ul class="teaching-list compact">
-  <li><strong>Message:</strong> "The audience is too generic. Make this unmistakably for bike commuters."</li>
-  <li><strong>Hero:</strong> "Show product, promise, CTA, and a hint of the next section on the first screen."</li>
-  <li><strong>Style:</strong> "Make it practical and urban, not luxury or fashion-oriented."</li>
-  <li><strong>Copy:</strong> "Replace filler claims with concrete benefits and one believable proof point."</li>
-  <li><strong>Creative section:</strong> "Add an interaction that demonstrates the product instead of another card row."</li>
-  <li><strong>Buildability:</strong> "Simplify decoration while keeping the hierarchy, type, color, and product signal."</li>
-</ul>
-
----
-
-# Two Paths Out of Open Design
+# From Open Design to the Final Build
 
 <div class="contrast-panel compact-contrast">
   <div>
-    <h2>Continue from the artifact</h2>
-    <p>Open Design already produces real files. Link or open the artifact source and ask the coding agent to continue from the existing HTML/CSS.</p>
+    <h2>Continue from its files</h2>
+    <p>Use the Open Design artifact as the starting code inside the final version and ask the coding agent to complete and verify it.</p>
   </div>
   <div>
     <h2>Hand off the direction</h2>
-    <p>Start a clean team folder and pass the artifact name, URL or screenshot, product brief, sections, and constraints. MCP can expose the live artifact when connected.</p>
+    <p>Open <strong>03-open-design</strong> and provide the artifact, screenshot, preserved choices, brief, sections, and known issue.</p>
   </div>
 </div>
 
@@ -1372,99 +1527,60 @@ Keep the result implementable as responsive HTML/CSS.
 
 ---
 
-# Add to the Brief Before Coding
+# Round 3: Coding Agent Prompt
 
 <div class="prompt-card code-prompt">
 
 ```text
-Selected Open Design artifact or screenshot:
-Visual choices to preserve:
-Creative section to build:
-Implementation constraints:
-Known issue to correct:
-Browser checks required:
-```
+Build the final responsive landing page from this handoff.
 
-</div>
+Product brief: [same brief]
+Open Design artifact or screenshot: [reference]
+Visual choices to preserve: [type, color, hierarchy, imagery]
+Known issue to correct: [observed problem]
 
-<p class="under-note">Keep the original product brief. Add only these decisions after Open Design, then give both parts to the coding agent.</p>
-
----
-layout: section
----
-
-<div class="section-mark">Day 2 / Code</div>
-<h1>Turn the Direction into a Working Page</h1>
-<p>Return to these slides when teams move into implementation. Use them as references while building and checking.</p>
-
----
-
-# Coding Agent: Step by Step
-
-<ol class="teaching-list compact">
-  <li><strong>Open the correct folder:</strong> use one team folder with a simple name such as <code>lamp-landing-page</code>.</li>
-  <li><strong>Start one agent:</strong> run <code>claude</code> or <code>codex</code>; one working path is enough.</li>
-  <li><strong>Give it the handoff:</strong> include the brief, selected design, required sections, creative section, CTA, and constraints.</li>
-  <li><strong>Ask for a small first build:</strong> static HTML/CSS first; avoid frameworks unless the team has a reason.</li>
-  <li><strong>Ask for evidence:</strong> require the file list, preview command, and browser checks.</li>
-  <li><strong>Pause after the first output:</strong> inspect the page before asking for visual polish.</li>
-</ol>
-
----
-
-# Reference: Coding Agent Prompt
-
-<div class="prompt-card code-prompt">
-
-```text
-Build a responsive static landing page from this handoff packet.
-
-Use index.html and style.css unless you explain why more is needed.
-Use the Open Design artifact as the visual direction.
-Include hero, benefits, details/proof, one creative section, and final CTA.
-Preserve product-specific copy; avoid generic startup language.
+Include all required sections and the creative section.
 Check laptop and phone layouts in the browser.
-
-Before finishing, report files changed, preview command, and what you checked.
+Report files changed, preview command, and evidence checked.
 ```
 
 </div>
 
 ---
 
-# Local Preview: Step by Step
+# Round 3: Final Build Steps
 
 <ol class="teaching-list compact">
-  <li><strong>Run the preview command:</strong> use the command the agent gives the team.</li>
-  <li><strong>Open the browser:</strong> judge the rendered page, not only the source files.</li>
-  <li><strong>Check the first screen:</strong> product, promise, CTA, visual cue, and a hint of the next section.</li>
-  <li><strong>Check phone width:</strong> no horizontal scroll, overlapping text, tiny controls, or clipped sections.</li>
-  <li><strong>Give evidence back:</strong> name what you saw, where it happened, and the result you want.</li>
-  <li><strong>Stop when it passes:</strong> complete the definition of done and prepare the demo.</li>
+  <li><strong>Open the final folder or artifact files.</strong></li>
+  <li><strong>Give the coding agent both kinds of context:</strong> the unchanged brief and selected visual direction.</li>
+  <li><strong>Build a complete simple version first:</strong> preserve the Open Design hierarchy before adding polish.</li>
+  <li><strong>Open the browser:</strong> inspect the artifact before sending another broad prompt.</li>
+  <li><strong>Make evidence-based corrections:</strong> fix observed problems one at a time.</li>
+  <li><strong>Stop at 1:25:</strong> a complete, explainable page matters more than another decorative turn.</li>
 </ol>
 
 ---
 
-# Coding Agent Follow-Ups
+# Browser QA: Step by Step
 
-<ul class="teaching-list compact">
-  <li><strong>Layout:</strong> "The hero is too tall. Show the product, CTA, and next section on the first screen."</li>
-  <li><strong>Mobile:</strong> "At phone width, stack sections cleanly and keep buttons readable."</li>
-  <li><strong>Copy:</strong> "The benefits are generic. Rewrite them for [specific audience] and situation."</li>
-  <li><strong>Visual:</strong> "Keep the Open Design hierarchy and color direction, but simplify decoration."</li>
-  <li><strong>Creative section:</strong> "Make the interaction understandable without instructions and usable on touch."</li>
-  <li><strong>Evidence:</strong> "Open the preview and report anything clipped, overlapping, missing, or misleading."</li>
-</ul>
+<ol class="teaching-list compact">
+  <li><strong>Open the actual preview:</strong> do not judge only the files or agent summary.</li>
+  <li><strong>Check the first screen:</strong> object, promise, CTA, product cue, and a hint of the next section.</li>
+  <li><strong>Check the full page:</strong> required sections are present and the story progresses clearly.</li>
+  <li><strong>Check phone width:</strong> no horizontal scroll, overlapping text, tiny controls, or clipped sections.</li>
+  <li><strong>Check interaction:</strong> buttons, links, hover states, and the creative section behave as expected.</li>
+  <li><strong>Give evidence back:</strong> name what you saw, where it happened, and the result you want.</li>
+</ol>
 
 ---
 
 # Coding Agent Pitfalls
 
 <ul class="teaching-list">
-  <li><strong>Wrong folder:</strong> stop immediately if the agent is reading or writing outside the team project.</li>
-  <li><strong>Huge first request:</strong> ask for a simple complete page before animation, frameworks, or polish.</li>
-  <li><strong>Unexplained changes:</strong> ask what files changed and why before approving another broad turn.</li>
-  <li><strong>Invented facts or packages:</strong> check claims, dependencies, commands, and links instead of trusting confident wording.</li>
+  <li><strong>Wrong folder:</strong> stop if the agent is reading or writing outside the current version.</li>
+  <li><strong>Version contamination:</strong> do not copy Version 1 or 2 code into a later round.</li>
+  <li><strong>Unexplained changes:</strong> ask what files changed and why before another broad instruction.</li>
+  <li><strong>Design drift:</strong> remind the agent which Open Design choices must remain.</li>
   <li><strong>Secrets in context:</strong> never paste API keys into prompts, files, screenshots, or shared notes.</li>
   <li><strong>"Done" without evidence:</strong> the page is not done until the team sees it work in the browser.</li>
 </ul>
@@ -1475,25 +1591,37 @@ Before finishing, report files changed, preview command, and what you checked.
 
 <ul class="teaching-list">
   <li><strong>Story:</strong> product, audience, pain, promise, and CTA are specific and consistent.</li>
-  <li><strong>Structure:</strong> hero, benefits, details/proof, creative section, and final CTA are present.</li>
-  <li><strong>First screen:</strong> product signal, promise, and CTA are visible without scrolling.</li>
+  <li><strong>Structure:</strong> hero, benefits, details or proof, creative section, and final CTA are present.</li>
+  <li><strong>First screen:</strong> product signal, promise, CTA, and a hint of the next section are visible.</li>
   <li><strong>Responsive:</strong> laptop and phone views have no overlap, clipping, horizontal scroll, or unreadable controls.</li>
-  <li><strong>Accessible:</strong> text has readable contrast, images have useful descriptions, and links or buttons have clear labels and visible focus.</li>
-  <li><strong>Evidence:</strong> the team can name what Open Design contributed, what the coding agent changed, and one correction.</li>
-  <li><strong>Demo ready:</strong> preview URL is open and both teammates know what they will say.</li>
+  <li><strong>Accessible:</strong> readable contrast, clear labels, image descriptions, and visible keyboard focus.</li>
+  <li><strong>Comparison ready:</strong> Versions 1, 2, and 3 can all be opened and explained.</li>
 </ul>
 
 ---
 
-# Reference: Command Cheat Sheet
+# Quick Reference While Building
 
 <div class="command-table">
-  <div><code>pwd / ls / cd</code><span>Confirm the current folder, inspect its files, and move into the team project.</span></div>
-  <div><code>claude / codex</code><span>Start one coding agent in the current project folder.</span></div>
-  <div><code>/status</code><span>Check model, access path, permissions, context, and session state.</span></div>
-  <div><code>/model</code><span>Choose the model and, when available, reasoning effort.</span></div>
+  <div><code>pwd / ls / cd</code><span>Confirm the current folder, inspect files, and enter the correct version.</span></div>
+  <div><code>claude / codex</code><span>Start the selected coding agent in the current folder.</span></div>
+  <div><code>/status</code><span>Check the model, access path, permissions, context, and session state.</span></div>
+  <div><code>/model</code><span>Keep the same model across all three rounds.</span></div>
   <div><code>/compact</code><span>Summarize a long conversation while keeping the important context.</span></div>
-  <div><code>/mcp</code><span>Confirm Open Design or another connected tool is available.</span></div>
+  <div><code>/plugins</code><span>Open Codex plugin search when installing Superpowers.</span></div>
+</div>
+
+---
+
+# Compare All Three Versions
+
+<div class="command-table">
+  <div><code>Product clarity</code><span>How quickly can someone understand the object, audience, and promise?</span></div>
+  <div><code>Visual direction</code><span>How specific and coherent are hierarchy, typography, color, imagery, and spacing?</span></div>
+  <div><code>Development process</code><span>What questions, plans, steps, and reviews happened before completion?</span></div>
+  <div><code>Browser evidence</code><span>What was actually previewed, tested, and corrected?</span></div>
+  <div><code>Time and effort</code><span>How long did the round take, and how many human corrections were needed?</span></div>
+  <div><code>Human judgment</code><span>Which important decisions still came from the team?</span></div>
 </div>
 
 ---
@@ -1501,6 +1629,7 @@ Before finishing, report files changed, preview command, and what you checked.
 # Resources for the Build
 
 <div class="link-grid compact-links">
+  <a href="https://github.com/obra/superpowers">Superpowers</a>
   <a href="https://open-design.ai">Open Design</a>
   <a href="https://github.com/nexu-io/open-design/tree/main/skills">Open Design skills</a>
   <a href="https://github.com/nexu-io/open-design/tree/main/design-systems">Open Design systems</a>
@@ -1508,126 +1637,42 @@ Before finishing, report files changed, preview command, and what you checked.
   <a href="https://code.claude.com/docs/en/skills">Claude Code skills</a>
   <a href="https://developers.openai.com/codex/cli">Codex CLI docs</a>
   <a href="https://developers.openai.com/codex/skills">Codex skills</a>
-  <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design">Responsive design reference</a>
 </div>
 
-<p class="under-note">Use references for structure, taste, and process. Do not copy another product's claims or identity.</p>
+<p class="under-note">Use official marketplaces and repositories. Do not install a similarly named plugin from an unknown source.</p>
 
 ---
 
-# Before Teams Start
-
-<div class="workshop-readiness">
-  <section>
-    <h2>Each team needs</h2>
-    <ul class="teaching-list compact">
-      <li>The brief worksheet, object list, and example page shared by the instructor.</li>
-      <li>One clearly named team folder and one Open Design project.</li>
-      <li>At least one working coding-agent access path.</li>
-      <li>A working local preview ready for the team demo. Nothing needs to be submitted or deployed.</li>
-    </ul>
-  </section>
-  <section>
-    <h2>If a tool fails</h2>
-    <ul class="teaching-list compact">
-      <li>Open Design unavailable: use the supplied reference artifact or screenshot.</li>
-      <li>Agent or API unavailable: move to the instructor path or share one working agent.</li>
-      <li>Preview unavailable: simplify to static HTML/CSS and ask for the smallest local preview.</li>
-      <li>After five minutes blocked: stop troubleshooting alone and ask for help.</li>
-    </ul>
-  </section>
-</div>
-
-<!--
-Distribute the brief and examples before teams start. The workshop ends with local demos, not a submission step.
--->
-
----
-layout: section
----
-
-<div class="section-mark">Build Session</div>
-<h1>Listening Stops Here</h1>
-<p>Choose the object, open the tools, and work the loop together.</p>
-
----
-
-# Build Round 1: Before Lunch
-
-<div class="handoff-stage">
-  <div>
-    <p class="kicker">Morning target</p>
-    <h2>A page opens locally.</h2>
-  </div>
-  <ol class="teaching-list compact">
-    <li><strong>Finish the brief:</strong> lock object, audience, promise, CTA, and required sections.</li>
-    <li><strong>Select one direction:</strong> complete the Open Design review and handoff packet.</li>
-    <li><strong>Start the coding agent:</strong> confirm it is working in the correct team folder.</li>
-    <li><strong>Build the simple complete version:</strong> prioritize working sections over visual polish.</li>
-    <li><strong>Before lunch:</strong> open the page in a browser and save the prompt, artifact, and preview URL.</li>
-  </ol>
-</div>
-
-<!--
-Leave this slide projected when the first work round starts. The morning goal is a working page, not a finished page.
--->
-
----
-
-# Before Lunch Checkpoint
+# Prepare the Final Demo
 
 <ul class="teaching-list checklist">
-  <li><strong>The team can say the product story in one sentence.</strong></li>
-  <li><strong>One Open Design direction has been selected.</strong></li>
-  <li><strong>The handoff packet is complete enough for another person to read.</strong></li>
-  <li><strong>The coding agent is working in the correct project folder.</strong></li>
-  <li><strong>A browser page opens locally.</strong> If not, simplify immediately and ask for help.</li>
+  <li><strong>Open all three versions before your team is called.</strong></li>
+  <li><strong>Keep the same brief visible.</strong></li>
+  <li><strong>Select one screenshot or first screen from each version.</strong></li>
+  <li><strong>Choose one process difference and one visual difference to explain.</strong></li>
+  <li><strong>Show one browser problem the team corrected.</strong></li>
+  <li><strong>Both teammates know which part they will present.</strong></li>
 </ul>
-
-<!--
-Return to this slide before lunch. It is a recovery checkpoint, not another lecture.
--->
-
----
-layout: section
----
-
-<div class="section-mark">30-45 Minutes</div>
-<h1>Lunch Break</h1>
-<p>Return at ________. Save the project, leave the preview URL noted, and plug in the laptop before stepping away.</p>
-
----
-
-# Build Round 2: After Lunch
-
-<ol class="teaching-list compact">
-  <li><strong>Reopen the page first:</strong> confirm the preview still works before making more changes.</li>
-  <li><strong>Complete the structure:</strong> hero, benefits, details/proof, creative section, and final CTA.</li>
-  <li><strong>Run browser QA:</strong> check first screen, laptop width, phone width, copy, controls, clipping, and overlap.</li>
-  <li><strong>Make one evidence-based correction:</strong> fix something the team actually observed in the browser.</li>
-  <li><strong>Prepare the demo:</strong> keep the page open and agree on who explains each part of the five minutes.</li>
-</ol>
-
-<p class="under-note">Required stop: 1:25 PM. A complete, explainable page matters more than another polish turn.</p>
 
 ---
 layout: section
 ---
 
 <div class="section-mark">Team Demos</div>
-<h1>Come Back Together</h1>
-<p>Four teams. Five minutes each. Keep the browser ready before speaking.</p>
+<h1>Show the Three Versions</h1>
+<p>Four teams. Five minutes each. Keep every preview open before speaking.</p>
 
 ---
 
 # Five Minutes Per Team
 
 <ol class="teaching-list compact">
-  <li><strong>0:00-0:45 / Object and angle:</strong> what did you draw, who is it for, and what is the promise?</li>
-  <li><strong>0:45-1:30 / Design direction:</strong> show the Open Design artifact and name one choice you kept.</li>
-  <li><strong>1:30-3:00 / Live page:</strong> open the landing page and show the first screen plus creative section.</li>
-  <li><strong>3:00-4:15 / Hard, easy, corrected:</strong> what was difficult, what was unexpectedly easy, and what did the first output get wrong?</li>
-  <li><strong>4:15-5:00 / Takeaway:</strong> one prompting, critique, browser-checking, or teamwork habit you would reuse.</li>
+  <li><strong>0:00-0:40 / Brief:</strong> object, audience, pain, and promise.</li>
+  <li><strong>0:40-1:25 / Version 1:</strong> show the direct coding-agent result and its main limitation.</li>
+  <li><strong>1:25-2:10 / Version 2:</strong> show what changed after adding Superpowers.</li>
+  <li><strong>2:10-3:25 / Version 3:</strong> show the Open Design direction and final working page.</li>
+  <li><strong>3:25-4:25 / Comparison:</strong> one process difference, one visual difference, and one correction.</li>
+  <li><strong>4:25-5:00 / Takeaway:</strong> what still required human judgment?</li>
 </ol>
 
 ---
@@ -1635,12 +1680,12 @@ layout: section
 # What You Practiced
 
 <ul class="teaching-list">
-  <li><strong>Briefing:</strong> turning a random object into a product story with a specific audience and promise.</li>
-  <li><strong>Prompting:</strong> giving tools enough context, constraints, and references to produce a useful output.</li>
-  <li><strong>Design review:</strong> checking whether a visual direction carries the story and can be built.</li>
-  <li><strong>Agentic coding:</strong> asking an agent to implement, explain, preview, and correct real files.</li>
-  <li><strong>Teamwork:</strong> sharing one screen while both people participate in decisions and review.</li>
-  <li><strong>Prototyping:</strong> using browser evidence to decide what to improve and when to stop.</li>
+  <li><strong>Controlled comparison:</strong> keeping the product brief stable while changing the workflow.</li>
+  <li><strong>Direct prompting:</strong> giving a coding agent enough context and constraints to produce a baseline.</li>
+  <li><strong>General workflow skills:</strong> observing how Superpowers changes planning, implementation, and verification.</li>
+  <li><strong>Design-specific context:</strong> using Open Design to create and communicate a visual direction.</li>
+  <li><strong>Browser QA:</strong> correcting the rendered page from evidence rather than agent claims.</li>
+  <li><strong>Team judgment:</strong> deciding what to accept, revise, preserve, simplify, and explain.</li>
 </ul>
 
 ---
@@ -1648,6 +1693,6 @@ layout: section
 # Keep Building
 
 <div class="closing-slide">
-  <h2>The page is the artifact.</h2>
-  <p>The reusable skill is the loop: brief -> generate -> inspect -> correct -> explain.</p>
+  <h2>Same model. Different support.</h2>
+  <p>The three versions show what tools, skills, design context, and human decisions each add to the result.</p>
 </div>
